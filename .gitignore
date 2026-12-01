@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+labs/02-slo-burn-rate/traffic.csv
