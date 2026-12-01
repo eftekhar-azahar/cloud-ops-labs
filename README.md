@@ -1,11 +1,11 @@
 # Cloud Ops Labs
 
 ![tests](https://github.com/eftekhar-azahar/cloud-ops-labs/actions/workflows/tests.yml/badge.svg)
-![python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 
 Hands-on labs for the operational side of running services on a cloud platform: health checks, SLOs and error budgets, and zero-downtime deploys. Each lab reproduces a real failure mode on your laptop, measures it, and shows the fix with numbers.
 
-Everything runs locally with Python 3.9+ (standard library only), Bash and curl. No cloud account, no containers, no costs, and every result below comes from an actual run.
+Everything runs locally with Python 3.10+ (standard library only), Bash and curl. No cloud account, no containers, no costs, and every result below comes from an actual run.
 
 | Lab | The question it answers | Headline result |
 |---|---|---|
@@ -54,7 +54,7 @@ The check tools use the same exit-code convention as my [bash-ops-scripts](https
 python3 -m unittest discover -s tests -v
 ```
 
-22 tests in about 45 seconds: app readiness, fault injection and graceful drain; health check thresholds, timeouts and grace period; SLO maths, alert timing and the exact figures quoted in the lab 02 README; both deploy strategies end to end and the load balancer refusing an unready backend. CI runs them on Python 3.9 and 3.13, plus ShellCheck.
+22 tests in about 45 seconds: app readiness, fault injection and graceful drain; health check thresholds, timeouts and grace period; SLO maths, alert timing and the exact figures quoted in the lab 02 README; both deploy strategies end to end and the load balancer refusing an unready backend. CI runs them on Python 3.10 and 3.13, plus ShellCheck.
 
 ## Author
 
